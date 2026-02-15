@@ -1,3 +1,9 @@
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Machine Learning](https://img.shields.io/badge/Machine-Learning-green)
+![Clustering](https://img.shields.io/badge/Algorithm-KMeans-orange)
+![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
+
+
 🎵 Creating Cohorts of Songs – Clustering & Segmentation Project
 📌 Problem Statement
 
